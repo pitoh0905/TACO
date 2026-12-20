@@ -1,0 +1,6 @@
+path: D:/Dowloads/TACO-master/yolo_dataset
+train: images/train
+val: images/val
+test: images/test
+nc: 5
+names: ['plastic', 'paper', 'glass', 'metal', 'other']
